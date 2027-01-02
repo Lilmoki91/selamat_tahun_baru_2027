@@ -30,7 +30,6 @@ body {
   color: var(--text);
   min-height: 100vh;
   line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
 }
 
 /* ---- Latar animasi ---- */
@@ -201,13 +200,12 @@ h1 {
   border: 1px solid rgba(148, 163, 184, 0.2);
   border-radius: 16px;
   padding: 18px;
-  backdrop-filter: blur(8px);
 }
 
 .card h2 {
   font-size: 1.05rem;
   color: var(--cyan);
-  margin-bottom: 10px;
+  margin-bottom: 8px;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -218,34 +216,39 @@ h1 {
   color: var(--text);
 }
 
-/* Bullet dalam kad */
+/* ---- Bullet dalam kad (Dibaiki - tidak lekat border) ---- */
 .card ul {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 8px;
+  margin: 0;
+  padding: 0 0 0 6px; /* ruang kiri dari border kad */
 }
 
 .card li {
   font-size: 0.9rem;
   color: var(--text);
-  padding-left: 20px;
+  padding-left: 18px; /* ruang teks dari bullet */
   position: relative;
-  line-height: 1.5;
+  line-height: 1.45;
 }
 
 .card li::before {
-  content: "\f111";
-  font-family: "Font Awesome 6 Free";
+  content: "•";
+  font-family: inherit;
   font-weight: 900;
-  font-size: 0.45rem;
-  position: absolute;
-  left: 4px;
-  top: 0.55em;
   color: var(--cyan);
+  position: absolute;
+  left: 0;
+  top: -5px;
+  font-size: 1.3rem;
+  line-height: 1.45;
 }
 
-.card li strong { color: #fff; }
+.card li strong {
+  color: #fff;
+}
 
 /* ---- Checklist ---- */
 .checklist {
@@ -254,43 +257,44 @@ h1 {
   border-radius: 16px;
   padding: 20px;
   margin-bottom: 20px;
-  backdrop-filter: blur(8px);
 }
 
 .checklist h3 {
   color: var(--green);
   font-size: 1.05rem;
-  margin-bottom: 12px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
+  margin-bottom: 10px;
 }
 
+/* ---- Checklist bullet (Dibaiki - tidak lekat border) ---- */
 .checklist ul {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
+  margin: 0;
+  padding: 0 0 0 6px; /* ruang kiri dari border kad */
 }
 
 .checklist li {
   font-size: 0.9rem;
-  padding-left: 24px;
+  padding-left: 22px; /* ruang teks dari tanda ✓ */
   position: relative;
-  line-height: 1.5;
+  line-height: 1.45;
 }
 
 .checklist li::before {
-  content: "\f00c";
-  font-family: "Font Awesome 6 Free";
-  font-weight: 900;
+  content: "✓";
+  font-family: inherit;
+  font-weight: 700;
   position: absolute;
   left: 0;
-  top: 0.15em;
+  top: 0.05em;
   color: var(--green);
 }
 
-.checklist li strong { color: #fff; }
+.checklist li strong {
+  color: #fff;
+}
 
 /* ---- Footer ---- */
 footer {
@@ -298,18 +302,9 @@ footer {
   font-size: 0.82rem;
   color: var(--muted);
   padding-top: 8px;
-  line-height: 1.6;
 }
 
 footer span {
   color: var(--gold);
   font-weight: 600;
-}
-
-/* ---- Responsif kecil ---- */
-@media (max-width: 480px) {
-  h1 { font-size: 1.6rem; }
-  .hero { padding: 24px 16px; }
-  .btn { padding: 10px 16px; font-size: 0.86rem; }
-  .card, .checklist { padding: 16px; }
 }
