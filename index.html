@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selamat Tahun Baru 2027 | Keselamatan Siber & PQC</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Latar: Hujan Nombor Binari -->
+  <canvas id="binaryRain"></canvas>
+
+  <!-- Latar: Bunga Api Three.js -->
+  <div id="fireworksContainer"></div>
+
+  <div class="container">
+    <!-- Hero / Kad Ucapan -->
+    <section class="hero">
+      <div class="badge">🔐 Edisi Keselamatan Digital • 2027</div>
+      <h1>Selamat Tahun Baru 2027</h1>
+      <p class="subtitle">
+        Semoga tahun ini membawa kesejahteraan, rezeki yang berkat, serta
+        <strong>privasi & keselamatan data</strong> yang lebih kebal di era kecerdasan buatan dan komputer kuantum.
+      </p>
+
+      <div class="controls">
+        <button class="btn" id="sealBtn">🔏 Jana Cop Masa Kriptografi 2027</button>
+        <button class="btn btn-firework" id="fireworkBtn">🎆 Toggle Bunga Api</button>
+        <button class="btn btn-music" id="musicBtn">🎵 Muzik Tahun Baru</button>
+      </div>
+
+      <div class="hash-box" id="hashOutput"></div>
+    </section>
+
+    <!-- Nota Keselamatan Siber 4 Teras -->
+    <section class="grid">
+      <article class="card">
+        <h2>👆 Biometrik Passkey</h2>
+        <p>
+          Berhenti guna kata laluan berulang. <strong>Passkey (WebAuthn)</strong> mengunci akses dengan cap jari atau wajah di dalam cip peranti—data biometrik sebenar tidak pernah dihantar ke server atau blockchain.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>🛡️ Post-Quantum (PQC)</h2>
+        <p>
+          Komputer kuantum masa depan berisiko memecahkan kriptografi lama. Piawaian baharu seperti <strong>ML-DSA (FIPS 204)</strong> melindungi tandatangan digital supaya kekal kalis kuantum.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>🌐 Web3 & DID</h2>
+        <p>
+          Dengan <strong>Decentralized Identifier (DID)</strong>, identiti digital menjadi milik anda sepenuhnya <strong>("self-sovereign")</strong>. Hanya <em>hash</em> bukti pengesahan ditambat di rantaian blok—bukan data peribadi anda.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>🔒 Prinsip Hash Anchoring</h2>
+        <p>
+          Simpan dokumen asal secara peribadi di peranti sendiri. Letakkan hanya <strong>SHA-256 hash (32 bait)</strong> secara awam sebagai bukti ketulenan yang mustahil dipalsukan.
+        </p>
+      </article>
+    </section>
+
+    <!-- Checklist Ringkas 2027 -->
+    <section class="checklist">
+      <h3>Nota Pantas Jaga Data Siber 2027</h3>
+      <ul>
+        <li>Jangan sesekali simpan atau kongsi data biometrik mentah, nombor IC, atau <em>seed phrase</em> secara awam.</li>
+        <li>Aktifkan <strong>Passkey</strong> atau pengesahan dua faktor (2FA) pada semua akaun penting.</li>
+        <li>Sentiasa semak pautan (URL) sebelum log masuk—elakkan laman <em>phishing</em> yang menyamar.</li>
+        <li>Gunakan prinsip <em>local-first</em>: kunci peribadi kekal di dalam kawalan peranti anda sahaja.</li>
+      </ul>
+    </section>
+
+    <footer>
+      Dibina dengan semangat teknologi selamat & merdeka digital • <span>2027</span>
+    </footer>
+  </div>
+
+  <!-- Three.js via CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
