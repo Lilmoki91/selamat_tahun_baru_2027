@@ -1,0 +1,265 @@
+:root {
+  --bg: #070b14;
+  --card: rgba(15, 23, 42, 0.62);
+  --border: rgba(56, 189, 248, 0.35);
+  --cyan: #38bdf8;
+  --gold: #fbbf24;
+  --green: #34d399;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* ---- Latar animasi ---- */
+#binaryRain {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+#fireworksContainer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+#fireworksContainer canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#fireworksContainer canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+  pointer-events: auto;
+}
+
+/* ---- Hero ---- */
+.hero {
+  text-align: center;
+  padding: 32px 20px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  margin-bottom: 20px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 5px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--gold);
+  border: 1px solid rgba(251, 191, 36, 0.45);
+  border-radius: 999px;
+  margin-bottom: 14px;
+  background: rgba(251, 191, 36, 0.08);
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #ffffff, var(--cyan), var(--gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.7));
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 0.98rem;
+  max-width: 520px;
+  margin: 0 auto 20px;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+/* ---- Butang ---- */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 6px;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #0284c7, #38bdf8);
+  color: #03101d;
+  font-weight: 800;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 12px;
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  user-select: none;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.35);
+}
+
+.btn-firework {
+  background: linear-gradient(135deg, #be123c, #fb7185);
+  color: #fff;
+}
+
+.btn-firework:hover {
+  box-shadow: 0 8px 20px rgba(251, 113, 133, 0.4);
+}
+
+.btn-firework.active {
+  background: linear-gradient(135deg, #10b981, #34d399);
+  color: #03101d;
+}
+
+.btn-music {
+  background: linear-gradient(135deg, #7c3aed, #a78bfa);
+  color: #fff;
+}
+
+.btn-music:hover {
+  box-shadow: 0 8px 20px rgba(167, 139, 250, 0.4);
+}
+
+.btn-music.active {
+  background: linear-gradient(135deg, #059669, #34d399);
+  color: #03101d;
+}
+
+/* ---- Hash box ---- */
+.hash-box {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 10px;
+  background: rgba(2, 6, 23, 0.85);
+  border: 1px dashed var(--green);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.78rem;
+  color: var(--green);
+  word-break: break-all;
+  display: none;
+}
+
+/* ---- Grid kad ---- */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+@media (min-width: 640px) {
+  .grid { grid-template-columns: 1fr 1fr; }
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.card h2 {
+  font-size: 1.05rem;
+  color: var(--cyan);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+/* ---- Checklist ---- */
+.checklist {
+  background: var(--card);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.checklist h3 {
+  color: var(--green);
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+}
+
+.checklist ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.checklist li {
+  font-size: 0.9rem;
+  padding-left: 24px;
+  position: relative;
+}
+
+.checklist li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: var(--green);
+  font-weight: bold;
+}
+
+/* ---- Footer ---- */
+footer {
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--muted);
+  padding-top: 8px;
+}
+
+footer span {
+  color: var(--gold);
+  font-weight: 600;
+}
